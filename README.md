@@ -1,6 +1,6 @@
 # FARHETNA — Mobile Edition 
 
-A luxury wedding and event planning single-page Flutter application for **FARHETNA**, inspired by the **FARHETNA web platform** and built without a database for **CSCI410 (Part 2 Submission)**.
+A luxury wedding and event planning single-page Flutter application for **FARHETNA**, inspired by the **FARHETNA web platform** and built without a database
 
 ## About FARHETNA
 Just like the **FARHETNA web experience**, this mobile version brings luxury event planning into a clean, curated single-page flow focused on high-end aesthetic presentation and interactive selection—covering venues, makeup & hairstylists, couture houses, event planners, and appointment/package customization—all running locally in-memory with no database.
