@@ -1,4 +1,4 @@
-# FARHETNA — Mobile Edition (CSCI410 Project 1)
+# FARHETNA — Mobile Edition 
 
 A luxury wedding and event planning single-page Flutter application for **FARHETNA**, inspired by the **FARHETNA web platform** and built without a database for **CSCI410 (Part 2 Submission)**.
 
